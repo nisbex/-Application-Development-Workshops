@@ -1,0 +1,14 @@
+C:\Application Development\Week 6\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.exe
+C:\Application Development\Week 6\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.deps.json
+C:\Application Development\Week 6\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.runtimeconfig.json
+C:\Application Development\Week 6\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.dll
+C:\Application Development\Week 6\DelegatesAndLINQ\bin\Debug\net10.0\DelegatesAndLINQ.pdb
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.AssemblyInfoInputs.cache
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.AssemblyInfo.cs
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.csproj.CoreCompileInputs.cache
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.dll
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\refint\DelegatesAndLINQ.dll
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.pdb
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\DelegatesAndLINQ.genruntimeconfig.cache
+C:\Application Development\Week 6\DelegatesAndLINQ\obj\Debug\net10.0\ref\DelegatesAndLINQ.dll

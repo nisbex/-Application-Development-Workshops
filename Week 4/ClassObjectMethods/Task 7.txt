@@ -1,0 +1,15 @@
+Option B — One OOP principle
+Pick Encapsulation, Inheritance, Abstraction or Polymorphism.
+Explain the principle, explain how classes and objects relate to it, and give at least two examples of how you would use it in a program.
+
+Ans: I would choose Option B - Encapsulation
+
+Encapsulation is an object-oriented programming principle that protects an object's data by restricting direct access to its fields and exposing controlled access through properties or methods. 
+Classes act as templates that bundle data and behavior together, while objects are instances whose internal state is protected.
+For example, a BankAccount class can keep the balance private and use deposit and withdrawal methods to prevent invalid negative balances.
+In a Player class, fields such as health and level can be private, with public methods checking that health cannot fall below zero.
+Encapsulation makes programs safer and easier to maintain because changes to implementation are hidden behind a consistent interface.
+
+Resources:
+- Classes and Objects: https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/objects
+- Properties: https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties

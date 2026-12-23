@@ -1,0 +1,14 @@
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.exe
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.deps.json
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.runtimeconfig.json
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.dll
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.pdb
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.GeneratedMSBuildEditorConfig.editorconfig
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.AssemblyInfoInputs.cache
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.AssemblyInfo.cs
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.csproj.CoreCompileInputs.cache
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.dll
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\refint\PersonalDetails.dll
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.pdb
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.genruntimeconfig.cache
+G:\My Drive\Year 3 BIT\Application Development\Week 1\PersonalDetails\obj\Debug\net10.0\ref\PersonalDetails.dll
